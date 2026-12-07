@@ -360,12 +360,12 @@
     {
       "name": "dsh-comfyui",
       "title": {
-        "en": "ComfyUI image generation",
-        "zh": "ComfyUI 生图"
+        "en": "AI image generation (ComfyUI / third-party APIs)",
+        "zh": "AI 生图（ComfyUI / 第三方 API）"
       },
       "description": {
-        "en": "Local Krea 2 Turbo generation: two presets (artist-style illustration, pixel game asset), prompt optimization, auto-started ComfyUI, and a gallery.",
-        "zh": "本地 Krea 2 Turbo 生图：两个预设（画师风插画 / 像素游戏资产）、提示词优化、自动启动 ComfyUI、独立界面与画廊。"
+        "en": "Local ComfyUI side by side with an extensible third-party provider registry — MiniMax H3-Image and any OpenAI-compatible endpoint, plus custom providers from config. Configure each service key and model in the panel; PNG up to 4K, multi-image, reference edits where supported.",
+        "zh": "本地 ComfyUI 与可扩展的第三方生图服务并列：内置 MiniMax H3-Image 与任意 OpenAI 兼容接口，可加自定义 provider；面板内配置各服务密钥并选择模型，支持 PNG 4K、多张、参考图编辑（按服务能力）。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21meVVJIj4KICA8cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNCIgZmlsbD0iIzE1MWIyYiIvPgogIDxyZWN0IHg9IjEzIiB5PSIxNSIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjBhMDIwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjYiIHI9IjQiIGZpbGw9IiM3ZWUwYTgiLz4KICA8cGF0aCBkPSJNMTUgNDNsMTEtMTIgOCA4IDYtNiA5IDEweiIgZmlsbD0iI2YwYTAyMCIgb3BhY2l0eT0iMC45Ii8+CiAgPHBhdGggZD0iTTIyIDUxaDIwIiBzdHJva2U9IiM3ZWUwYTgiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "prophetcrab",
@@ -378,12 +378,26 @@
           "dsh",
           "dsh-plugin",
           "comfyui",
+          "minimax",
+          "image-generation",
           "flux",
           "krea",
           "text-to-image"
         ]
       },
       "versions": [
+        {
+          "version": "0.9.2",
+          "publishTimestamp": 1796291872,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/prophetcrab/dsh-comfyui",
+            "commit": "d07e49076beff89684d89038c71e1874106e9e82"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        },
         {
           "version": "0.8.0",
           "publishTimestamp": 1793179695,
